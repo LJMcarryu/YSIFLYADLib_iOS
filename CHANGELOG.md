@@ -4,64 +4,39 @@
 
 <!-- ifly-release-status: {"version":"6.5.5","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.5.5/ys/fast-release-record.json"} -->
 
-本版提供开屏、Banner、插屏和自渲染信息流四种广告形式，不包含激励广告。
-
-从 `6.5.5-beta.1` 升级时，请移除激励广告入口及相关 API 调用，重新安装同版 SDK 和完整资源包后编译。历史 `6.5.5-beta.1` 的激励能力与验证记录仍归属该版本，不代表本版能力。
-
-本版尚未完成安装、构建与广告展示验证，请先在宿主 App 中联调。
+支持开屏、Banner、插屏和自渲染信息流。从 `6.5.5-beta.1` 升级时，请移除激励广告调用，并替换为同版 SDK 和资源。
 
 ## [6.5.5-beta.1] - 发布说明
 
-
-
-新增激励广告。main 上 CocoaPods、SwiftPM 和手动示例已同步到此版本并通过构建和模拟器启动检查。见[版本说明](README.md#655-beta1-版本说明)。
+预发布版新增激励广告，提供三种接入方式的示例。
 
 ## [6.5.4] - 发布说明
 
-
-
-修复自渲染信息流从横屏打开仅竖屏落地页时反复旋转的问题。使用默认方向配置的接入方无需新增适配；升级后请在宿主 App 中核对左右横屏进入落地页、关闭返回和前后台切换。
-
-旧系统真机、真实媒体宿主及 Apple 审核仍需分别验证。
+修复信息流广告打开竖屏落地页时可能反复旋转的问题。
 
 ## [6.5.3] - 发布说明
 
+优化开屏返回和广告加载。
 
-
-
+移除 `YSIFLYNativeFeedAdData` 的 `marketURL` 和 `downloadURL`。升级时请删除相关调用并重新编译，广告跳转交由 SDK 处理。
 
 ## [6.5.3-beta.1] - 预发布候选
 
-本预发布仅用于接入测试；生产环境默认继续使用 `6.5.2`。发布可用性与验收范围以同版发布记录为准，真机广告运行、宿主联调和 Apple 审核须分别验证。
+此预发布版仅供接入测试。优化开屏返回和广告加载。
 
-
-
-- 优化开屏返回宿主后的展示处理与广告加载稳定性。
-- 不兼容调整：本预发布移除 `YSIFLYNativeFeedAdData.marketURL` 和 `YSIFLYNativeFeedAdData.downloadURL`。使用这些属性的接入方须移除访问并重新编译适配层。`targetURL` 仅表示落地页地址，不能等价替代已移除的商店或下载地址；点击和跳转继续由 SDK 处理。
-
-- 2026-11-19：同步 main 分支三种接入示例的 `6.5.3-beta.1` 依赖、固定版本锁与手动资产清单。三种方式均通过 arm64 模拟器/设备架构 Debug 构建和产物核对；真机广告运行与签名分发需另行验证。历史 Tag 保留发布时的示例。
+移除 `YSIFLYNativeFeedAdData` 的 `marketURL` 和 `downloadURL`。升级时请删除相关调用并重新编译，广告跳转交由 SDK 处理。
 
 ## [6.5.2] - 发布说明
 
-优化广告展示与交互体验，调整请求处理与日志输出。
-
-
+优化广告展示和交互体验。
 
 ## [6.5.1] - 发布说明
 
-优化资源与接入配置，同步三种安装方式的示例。CocoaPods、SwiftPM 和手动集成均已通过安装、版本锁定及 arm64 模拟器/设备架构构建验证；真机广告展示需另行联调。
-
-
-
-
+完善资源配置，更新 CocoaPods、SwiftPM 和手动接入示例。
 
 ## [6.5.0] - 更新说明
 
-> `6.5.0` 已验证 CocoaPods、SwiftPM 的安装、版本锁定与模拟器构建；真机广告展示需在宿主 App 中联调。
-
-
-
-> 以下为历史版本记录，验收结论仅适用于各节明确列出的历史版本。
+该版安装步骤见[同版接入说明](https://github.com/LJMcarryu/YSIFLYADLib_iOS/blob/6.5.0/README.md)。
 
 ## [6.4.6] - TOS 分发
 
@@ -69,28 +44,32 @@
 
 下载文件与校验值见[版本下载记录](https://download-adsdk.voiceads.cn/ios_sdk/6.4.6/ys/release-record.json)。
 
+## [6.4.4] - 发布说明
 
-## [6.4.4] - 发布工程优化
+<a id="644---发布工程优化"></a>
 
 <a id="变更"></a>
 
 优化 SDK 分发。公开 API、广告形式和最低系统要求保持不变。
 
+## [6.4.2] - 发布说明
 
-## [6.4.2] - 冻结与发布记录
+<a id="642---冻结与发布记录"></a>
 
 更新 SDK 分发。
 
+## [6.4.1] - 发布说明
 
-## [6.4.1] - 发布工程优化
+<a id="641---发布工程优化"></a>
 
 <a id="变更-1"></a>
 <a id="变更-2"></a>
 
 优化 SDK 分发。
 
+## [6.4.0] - 发布说明
 
-## [6.4.0] - 冻结与发布记录
+<a id="640---冻结与发布记录"></a>
 
 <a id="变更-3"></a>
 
@@ -98,33 +77,27 @@
 
 开屏 `customWindow` 须与宿主页面处于同一 Scene，并保持可见、尺寸有效。
 
-
 ## [6.3.5] - 2026-09-14
 
 优化广告加载、展示及视频播放。
-
 
 ## [6.3.1] - 2026-09-01
 
 优化广告加载与诊断信息。
 
-
 ## [6.3.0] - 2026-08-25
 
 优化 NativeFeed 视图绑定、点击交互与页面跳转。
 
-
 ## [6.2.4] - 2026-08-17
 
 优化 NativeFeed 视图绑定与点击处理。
-
 
 ## [6.2.3] - 2026-08-16
 
 NativeFeed 新增 `allowsExternalClickViews`，默认 `NO`；需要外部点击视图时显式开启。
 
 新增 `ysifly_detachFromCurrentContainer` 便利方法。
-
 
 ## [6.2.2] - 2026-08-10
 
@@ -137,7 +110,6 @@ NativeFeed 改用 Ad 级 `ysifly_attachWithViewBinder:error:` 挂载、容器级
 
 移除 `YSIFLYNativeFeedDisplaySession`、`YSIFLYNativeFeedAdBinding`、`ysifly_beginDisplaySessionWithError:`、`ysifly_bindAdWithViewBinder:error:`、`ysifly_unbindAd` 和 `ysifly_endDisplaySession`。从旧版升级须替换相关调用并重新编译。
 
-
 ## [6.2.1] - 2026-08-07
 
 <a id="新增"></a>
@@ -147,7 +119,6 @@ NativeFeed 改用 Ad 级 `ysifly_attachWithViewBinder:error:` 挂载、容器级
 NativeFeed 新增 `YSIFLYNativeFeedDisplaySession`、`YSIFLYNativeFeedAdBinding` 及列表展示接口，支持 Cell 复用。
 
 旧的 `ysifly_bindAdWithViewBinder:error:` / `ysifly_unbindAd` 用于固定卡片，两种接入方式不能在同一广告实例混用。
-
 
 ## [6.2.0] - 2026-08-06
 
@@ -161,7 +132,6 @@ NativeFeed 新增 `YSIFLYNativeFeedDisplaySession`、`YSIFLYNativeFeedAdBinding`
 
 iOS 14 及以上传入 IDFA 前须取得 ATT 授权；授权后需要显式传入 IDFA 时，请重新读取并设置。
 
-
 ## [6.1.0] - 2026-07-31
 
 <a id="不兼容变更"></a>
@@ -173,7 +143,6 @@ iOS 14 及以上传入 IDFA 前须取得 ATT 授权；授权后需要显式传�
 
 完善 SwiftPM 资源集成与接入示例。
 
-
 ## [6.0.14] - 2026-07-20
 
 <a id="新增-3"></a>
@@ -183,14 +152,12 @@ iOS 14 及以上传入 IDFA 前须取得 ATT 授权；授权后需要显式传�
 
 完善视频完播页，优化广告请求。
 
-
 ## [6.0.13] - 2026-07-09
 
 <a id="新增-4"></a>
 <a id="说明"></a>
 
 优化 NativeFeed 展示与素材处理。
-
 
 ## [6.0.12] - 2026-07-08
 
@@ -202,7 +169,6 @@ iOS 14 及以上传入 IDFA 前须取得 ATT 授权；授权后需要显式传�
 
 `YSAdvSDK.bundle` 改为外置资源；CocoaPods 自动加入，SwiftPM 和手动集成须加入 App target 的 Copy Bundle Resources。
 
-
 ## [6.0.11] - 2026-07-08
 
 <a id="修复"></a>
@@ -210,13 +176,11 @@ iOS 14 及以上传入 IDFA 前须取得 ATT 授权；授权后需要显式传�
 
 优化广告跳转。
 
-
 ## [6.0.10] - 2026-07-01
 
 <a id="新增-5"></a>
 
 NativeFeed 新增可选回调 `ysifly_nativeFeedAdWillDismissLandingPage:`，用于在落地页开始关闭前处理宿主页面；原有关闭完成回调保留。
-
 
 ## [6.0.9] - 2026-06-30
 
@@ -224,13 +188,11 @@ NativeFeed 新增可选回调 `ysifly_nativeFeedAdWillDismissLandingPage:`，用
 
 优化 NativeFeed 素材兼容性与竞价处理。
 
-
 ## [6.0.8] - 2026-06-22
 
 <a id="变更-11"></a>
 
 优化日志处理。
-
 
 ## [6.0.7] - 2026-06-18
 
@@ -238,20 +200,17 @@ NativeFeed 新增可选回调 `ysifly_nativeFeedAdWillDismissLandingPage:`，用
 
 优化服务端竞价接入。
 
-
 ## [6.0.6] - 2026-06-17
 
 <a id="变更-13"></a>
 
 优化日志处理。
 
-
 ## [6.0.5] - 2026-06-17
 
 <a id="变更-14"></a>
 
 版本号调整为 `6.0.5`，优化资源加载。
-
 
 ## [1.0.4] - 2026-06-16
 
@@ -263,14 +222,12 @@ NativeFeed 新增可选回调 `ysifly_nativeFeedAdWillDismissLandingPage:`，用
 
 修复广告图标显示问题，优化资源加载。
 
-
 ## [1.0.3] - 2026-06-16
 
 <a id="变更-15"></a>
 <a id="说明-5"></a>
 
 调整日志输出。
-
 
 ## [1.0.2] - 2026-06-16
 
@@ -280,13 +237,11 @@ NativeFeed 新增可选回调 `ysifly_nativeFeedAdWillDismissLandingPage:`，用
 
 `1.0.0` / `1.0.1` 已停止使用，请升级到后续可用版本。
 
-
 ## [1.0.1] - 2026-06-16（已下线）
 
 <a id="修复-4"></a>
 
 调整交付方式。该版本已停止使用，请升级到后续可用版本。
-
 
 ## [1.0.0] - 2026-06-16（已下线）
 
