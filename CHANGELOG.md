@@ -1,8 +1,14 @@
 # 更新日志
 
+## [6.5.10] - 发布说明
+
+<!-- ifly-release-status: {"version":"6.5.10","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.5.10/ys/fast-release-record.json"} -->
+
+本版安装方式见[接入指南](docs/接入指南/README.md)。
+
 ## [6.5.5] - 发布说明
 
-<!-- ifly-release-status: {"version":"6.5.5","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.5.5/ys/fast-release-record.json"} -->
+
 
 支持开屏、Banner、插屏和自渲染信息流。从 `6.5.5-beta.1` 升级时，请移除激励广告调用，并替换为同版 SDK 和资源。
 

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": "6.5.5",
+  "version": "6.5.10",
   "channel": "ys",
   "assets": [
     {
       "name": "YSIFLYADLib.xcframework",
-      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.5.5/ys/YSIFLYADLib.xcframework.zip",
-      "sha256": "7c55f2a21cfb5a7bd68d724822428fe75fc7591081fc6e4f728ec339b2eb223d"
+      "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.5.10/ys/YSIFLYADLib.xcframework.zip",
+      "sha256": "865626490edf2bcf549d6d37e38827f00a4a7cd7136d0689beaf1e288ab72a39"
     }
   ]
 }
