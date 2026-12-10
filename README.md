@@ -26,7 +26,7 @@
 
 | 项目 | 说明 |
 | --- | --- |
-| 广告能力 | 开屏、Banner、插屏、自渲染信息流（单图、多图、视频）；不包含激励广告 |
+| 广告能力 | 开屏、Banner、插屏、自渲染信息流（单图、多图、视频）、激励广告（6.6.1 起） |
 | CocoaPods product | `YSIFLYADLib` |
 | 代码模块 / 导入 | `YSIFLYADLib` / `#import <YSIFLYADLib/YSIFLYADLib.h>` |
 | 资源包 | `YSAdvSDK.bundle`，含 `PrivacyInfo.xcprivacy` |
@@ -72,7 +72,7 @@ open YourApp.xcworkspace
 
 ## 最小使用流程
 
-SDK 无需额外 App ID 初始化。完成宿主隐私流程，使用平台分配给当前 App 和广告形式的广告位，创建并强持有广告对象、设置 delegate，然后调用 `ysifly_loadAd`。开屏、Banner、插屏收到 Ready 后检查有效性、来源窗口与宿主展示时机，再调用展示方法；失败、结束或宿主放弃等待时继续业务并清理对象。成功展示后的下一次机会需新建对象。
+SDK 无需额外 App ID 初始化。完成宿主隐私流程，使用平台分配给当前 App 和广告形式的广告位，创建并强持有广告对象、设置 delegate，然后调用 `ysifly_loadAd`。开屏、Banner、插屏和激励广告收到 Ready 后检查有效性、来源窗口与宿主展示时机，再调用展示方法；失败、结束或宿主放弃等待时继续业务并清理对象。成功展示后的下一次机会需新建对象。
 
 完整普通请求示例、稍后展示与失败出口见[广告加载与展示](docs/接入指南/广告加载与展示.md)。NativeFeed 使用 DidLoad → 媒体渲染 → attach 流程，没有 Ready 回调；临时离屏按具体容器 detach，数据项继续持有同一广告。
 

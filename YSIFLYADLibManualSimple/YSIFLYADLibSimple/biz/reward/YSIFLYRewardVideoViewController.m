@@ -114,7 +114,7 @@
 - (void)ysifly_rewardVideoAdDidReady:(YSIFLYRewardVideoAd *)ad {
     if (ad != self.rewardAd) return;
     [self setShowEnabled:[ad ysifly_isAdValid]];
-    [self log:@"DidReady：可点击 Show。"];
+    [self log:@"DidReady：可点击 Show，视频可能仍在缓存。"];
 }
 
 - (void)ysifly_rewardVideoAdDidShow:(YSIFLYRewardVideoAd *)ad {
