@@ -1,4 +1,4 @@
-# 本示例固定使用 6.6.0；请运行 pod install 生成锁文件。安装与运行需在宿主 App 中验证。
+# 本示例固定使用 6.6.1；请运行 pod install 生成锁文件。安装与运行需在宿主 App 中验证。
 # 历史 Tag、Release 和资产保持不可变。
 
 source 'https://cdn.cocoapods.org/'
@@ -10,5 +10,5 @@ target 'YSIFLYADLibSimple' do
   use_frameworks!
   # 通过同版 Tag 的 Podspec 接入，自动添加资源包和 -ObjC。
   # 静态 XCFramework 随 App 链接，无需 Embed。
-  pod 'YSIFLYADLib', :podspec => 'https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/ys/YSIFLYADLib.podspec'
+  pod 'YSIFLYADLib', :podspec => 'https://download-adsdk.voiceads.cn/ios_sdk/6.6.1/ys/YSIFLYADLib.podspec'
 end

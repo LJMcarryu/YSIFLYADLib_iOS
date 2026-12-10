@@ -1,9 +1,9 @@
 # YS 广告 iOS SDK
 
 <!-- ifly-fast-release-notice:start -->
-当前版本：`6.6.0`。本版尚未完成安装、构建与广告展示验证，请先在宿主 App 中联调。
+当前版本：`6.6.1`。本版尚未完成安装、构建与广告展示验证，请先在宿主 App 中联调。
 
-<!-- ifly-release-status: {"version":"6.6.0","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/ys/fast-release-record.json"} -->
+<!-- ifly-release-status: {"version":"6.6.1","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.6.1/ys/fast-release-record.json"} -->
 
 <!-- ifly-fast-release-notice:end -->
 
@@ -13,11 +13,11 @@
 
 ## 三种接入示例
 
-三个示例请从 [main 分支源码 ZIP](https://github.com/LJMcarryu/YSIFLYADLib_iOS/archive/refs/heads/main.zip) 下载，或克隆 main。SDK 依赖固定到 `6.6.0`。接入自己的 App 请从[安装指南](docs/接入指南/安装与资源配置.md)开始，包含完整下载、资源来源、Xcode 配置和安装检查。
+三个示例请从 [main 分支源码 ZIP](https://github.com/LJMcarryu/YSIFLYADLib_iOS/archive/refs/heads/main.zip) 下载，或克隆 main。SDK 依赖固定到 `6.6.1`。接入自己的 App 请从[安装指南](docs/接入指南/安装与资源配置.md)开始，包含完整下载、资源来源、Xcode 配置和安装检查。
 
 | 接入方式 | 独立示例 | 首次准备 |
 | --- | --- | --- |
-| SwiftPM | [YSIFLYADLibSwiftPMSimple](YSIFLYADLibSwiftPMSimple/README.md) | 打开 workspace，解析固定版本 `6.6.0` |
+| SwiftPM | [YSIFLYADLibSwiftPMSimple](YSIFLYADLibSwiftPMSimple/README.md) | 打开 workspace，解析固定版本 `6.6.1` |
 | CocoaPods | [YSIFLYADLibSimple](YSIFLYADLibSimple/README.md) | 在示例目录运行 `pod install` |
 | 手动集成 | [YSIFLYADLibManualSimple](YSIFLYADLibManualSimple/README.md) | 运行示例内 `准备SDK.py`，再打开 workspace |
 
@@ -45,7 +45,7 @@
 
 ### Swift Package Manager（推荐）
 
-在 Xcode 添加 `https://github.com/LJMcarryu/YSIFLYADLib_iOS.git`，选择 Exact Version `6.6.0`，按安装指南选择 Product 并配置宿主链接与资源。
+在 Xcode 添加 `https://github.com/LJMcarryu/YSIFLYADLib_iOS.git`，选择 Exact Version `6.6.1`，按安装指南选择 Product 并配置宿主链接与资源。
 
 ### CocoaPods
 
@@ -57,7 +57,7 @@ platform :ios, '11.0'
 
 target 'YourApp' do
   use_frameworks!
-  pod 'YSIFLYADLib', :podspec => 'https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/ys/YSIFLYADLib.podspec'
+  pod 'YSIFLYADLib', :podspec => 'https://download-adsdk.voiceads.cn/ios_sdk/6.6.1/ys/YSIFLYADLib.podspec'
 end
 ```
 
