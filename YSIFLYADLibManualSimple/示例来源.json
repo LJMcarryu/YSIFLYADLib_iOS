@@ -1,5 +1,5 @@
 {
-  "sdkVersion": "6.5.10",
+  "sdkVersion": "6.6.0",
   "demoSourceCommit": "02f456849b372fdf05329f7ab30e986f99c8ecc6",
   "demoSourceDirectory": "YSIFLYADLibSimple",
   "integration": "manual",
@@ -7,9 +7,6 @@
     "SDKResources/YSAdvSDK.bundle/IFLYAdGIF_shack.gif": "cf976e99b4bdbdd7d5268eb40eafcc55b11ba4ec829ed43926d7cd8709e86473",
     "SDKResources/YSAdvSDK.bundle/IFLYAdGIF_slide.gif": "24741967efe06caf09849528efe1611d5ed97e97e3189c89f8c976246ee5364e",
     "SDKResources/YSAdvSDK.bundle/IFLYAd_click.png": "c9dff8637487a24f6ef1feed55592468868a4288ed1ac53fc0d7b5cb82f23582",
-    "SDKResources/YSAdvSDK.bundle/IFLYAd_reward_dialog_achieve_bg.png": "c6c50814d3db26cdaaadb72b8ebcca99a53c051f682712efa3bdf8f125b63dc1",
-    "SDKResources/YSAdvSDK.bundle/IFLYAd_reward_dialog_bg.png": "ee1e2e709da7ddbe674e160257b22cbecc606b60fe61e22013abfc9caa80d7cd",
-    "SDKResources/YSAdvSDK.bundle/IFLYAd_reward_hand.png": "4084b1840aa26ea54c1d57c38f7b96e3296ee19c4f5dbeb7e293cfe4b356a2df",
     "SDKResources/YSAdvSDK.bundle/IFLYAd_right_arrow.png": "7f0e0618e82c2b37950fa67f0158756d3b894d43ed1782900469b9daf96acedc",
     "SDKResources/YSAdvSDK.bundle/IFLYAd_shack.png": "f61568ccf9483c185028a3cd3af0a795836ee45779695e98a5b19c8bed5b654f",
     "SDKResources/YSAdvSDK.bundle/IFLYFPlayer_close_volume.png": "d33298dd5563a1ae35ef18334e05eff110103dfe1488c506cc0f1a03c747d375",

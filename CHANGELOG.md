@@ -2,11 +2,13 @@
 
 ## [6.6.0] - 发布说明
 
+<!-- ifly-release-status: {"version":"6.6.0","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.6.0/ys/fast-release-record.json"} -->
+
 开屏图片按展示区域适配。留白较大时完整显示图片，并用同图模糊背景填充留白。
 
 ## [6.5.10] - 发布说明
 
-<!-- ifly-release-status: {"version":"6.5.10","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.5.10/ys/fast-release-record.json"} -->
+
 
 本版安装方式见[接入指南](docs/接入指南/README.md)。
 
