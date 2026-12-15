@@ -1,12 +1,18 @@
 # 更新日志
 
+<!-- ifly-formal-metadata:start -->
+当前版本：`6.6.2-beta.1`。发布状态与验证范围以 `release-state.json` 和本版发布记录为准。
+
+<!-- ifly-release-status: {"version":"6.6.2-beta.1","status":"FORMAL","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/ys/release-record.json"} -->
+<!-- ifly-formal-metadata:end -->
+
 ## [6.6.2-beta.1] - 发布说明
 
 SDK 自动生成的请求 ID 已改为 `AD_<UUID>`。如需获取请求时间，请读取时间字段。自行传入请求 ID 的接入方无需调整。
 
 ## [6.6.1] - 发布说明
 
-<!-- ifly-release-status: {"version":"6.6.1","status":"FAST_UNVERIFIED","distribution":"tos","releaseUrl":"https://download-adsdk.voiceads.cn/ios_sdk/6.6.1/ys/fast-release-record.json"} -->
+
 
 YS 多格式包恢复激励广告，支持视频边播边缓存、退出挽留及落地页返回后续播。收到就绪回调后可展示，按奖励生效回调发奖。升级时同步替换 SDK 与资源包。[激励广告接入](docs/接入指南/广告加载与展示.md#激励广告)
 
