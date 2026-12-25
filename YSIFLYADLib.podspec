@@ -2,11 +2,11 @@
 
 Pod::Spec.new do |s|
   s.name     = 'YSIFLYADLib'
-  s.version = '6.6.2-beta.1'
+  s.version = '6.6.2-beta.2'
   s.summary  = 'YSIFLYADLib —— YS 媒体定制 iOS 广告 SDK。'
   s.homepage = 'https://github.com/LJMcarryu/YSIFLYADLib_iOS'
   s.author   = { 'LJMcarryu' => 'jmliu6@iflytek.com' }
-  s.source = { :http => 'https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.1/ys/YSIFLYADLib-6.6.2-beta.1.zip', :sha256 => '084208df9017fc33faf78cba65d8ccc63226ad549181e1eb96a4a398851ee85d' }
+  s.source = { :http => 'https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.2/ys/YSIFLYADLib-6.6.2-beta.2.zip', :sha256 => '0e21f384c16e6192771c7c8b44cae39a3523df330dbd9fadb79bb733530f06f9' }
   s.license  = { :type => 'MIT', :file => 'LICENSE' }
   s.platform = :ios, '11.0'
   s.static_framework = true
