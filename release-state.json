@@ -2,7 +2,7 @@
   "podspecDelivery": "tos",
   "schemaVersion": 4,
   "distributionBackend": "tos",
-  "phase": "FROZEN",
+  "phase": "CLOSED",
   "version": "6.6.2-beta.2",
   "channel": "ys",
   "repository": "LJMcarryu/YSIFLYADLib_iOS",
@@ -36,5 +36,8 @@
       "sha256": "32856cf34c024b12738b28f1f8a14799ef8935c3fcc2b21af26764508069e017",
       "url": "https://download-adsdk.voiceads.cn/ios_sdk/6.6.2-beta.2/ys/YSIFLYADLib.podspec"
     }
-  ]
+  ],
+  "distributionRevisionId": "c0660e728e1b594f818a9b613dbf281379a705401abf3695b51a2052627670f0",
+  "verifyReceiptSha256": "c91f576304302249b8babc066afffe3934c9d9d829a65ae3a762aaf70de6a594",
+  "tagCommit": "9bade10c9ff2477e94e1db7c14db39c42da6ee6e"
 }
