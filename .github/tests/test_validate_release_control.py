@@ -41,7 +41,7 @@ class ValidateReleaseControlTests(unittest.TestCase):
         self.scripts = self.root / "control"
         self.scripts.mkdir()
         for name in ("validate_release_control.py", "release_metadata_control.py",
-                     "github_http_retry.py"):
+                     "github_http_retry.py", "release_version.py"):
             shutil.copyfile(SCRIPTS / name, self.scripts / name)
         self.contract = {
             "schemaVersion": 1, "state": "CANDIDATE", "channel": "general",
